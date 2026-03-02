@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "changelog-ai"
+version = "0.1.0"
+description = "Generate structured changelog markdown from git commits."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "OpenClaw" }]
+dependencies = []
+
+[project.scripts]
+changelog-ai = "changelog_ai.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
